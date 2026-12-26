@@ -32,6 +32,6 @@
     "ts-loader": "10.0.0",
     "typescript": "7.0.2",
     "webpack": "5.114.4",
-    "webpack-cli": "7.3.4"
+    "webpack-cli": "8.0.0"
   }
 }
